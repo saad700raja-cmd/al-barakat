@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Al Barakhat - Premium Fast Food Restaurant. Experience the finest golden flavors in a sophisticated black and gold atmosphere.">
+    <title>Al Barakhat | Premium Fast Food Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Al Barakhat Home">
+                <img src="logo.svg" alt="Al Barakhat Logo" class="logo-image" id="logoImage">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#order" class="nav-link nav-cta">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-text">Est. 2024</span>
+                <div class="badge-divider"></div>
+                <span class="badge-text">Premium Fast Food</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Al Barakhat</span>
+                <span class="title-line title-gold">Golden Flavors</span>
+            </h1>
+            <p class="hero-subtitle">Where culinary mastery meets premium indulgence. Experience the art of golden fried perfection in every bite.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                <a href="#order" class="btn btn-secondary">Order Online</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-label">Signature Items</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Years Excellence</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="98">0</span>
+                    <span class="stat-label">Satisfaction %</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to discover</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Story</span>
+                <h2 class="section-title">Crafting <span class="gold">Golden Moments</span></h2>
+                <p class="section-subtitle">Every dish tells a story of passion, precision, and the pursuit of perfection</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Where Tradition Meets Innovation</h3>
+                        <p>Founded on the belief that fast food can be an elevated experience, Al Barakhat redefines what it means to dine quickly without compromising on quality. Our chefs bring decades of culinary expertise, transforming classic comfort foods into golden masterpieces.</p>
+                        <p>Every ingredient is hand-selected, every recipe meticulously tested, and every dish crafted with the same dedication you'd find in the finest establishments—served at the speed of modern life.</p>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Premium Ingredients</h4>
+                                <p>Sourced from the finest local farms and trusted suppliers</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Fresh Daily</h4>
+                                <p>Prepared fresh every morning, served at peak perfection</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Golden Standard</h4>
+                                <p>Every dish meets our exacting quality benchmarks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=800&q=80" alt="Al Barakhat Kitchen" class="about-img">
+                        <div class="image-accent"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">12+</span>
+                        <span class="exp-text">Years of<br>Culinary Excellence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section class="signature" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Menu</span>
+                <h2 class="section-title">Signature <span class="gold">Creations</span></h2>
+                <p class="section-subtitle">Handcrafted with precision, served with pride</p>
+            </div>
+            <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+                <button class="menu-tab active" role="tab" aria-selected="true" data-category="fried">Golden Fried</button>
+                <button class="menu-tab" role="tab" aria-selected="false" data-category="burgers">Premium Burgers</button>
+                <button class="menu-tab" role="tab" aria-selected="false" data-category="sides">Gourmet Sides</button>
+                <button class="menu-tab" role="tab" aria-selected="false" data-category="drinks">Artisan Drinks</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Visual Journey</span>
+                <h2 class="section-title">Through the <span class="gold">Lens</span></h2>
+                <p class="section-subtitle">Witness the artistry behind every golden creation</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Guest Reviews</span>
+                <h2 class="section-title">Voices of <span class="gold">Delight</span></h2>
+            </div>
+            <div class="testimonials-track" id="testimonialsTrack">
+                <!-- Testimonials rendered by JS -->
+            </div>
+            <div class="testimonials-nav">
+                <button class="testimonial-btn prev" aria-label="Previous testimonial">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                </button>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+                <button class="testimonial-btn next" aria-label="Next testimonial">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Order Section -->
+    <section class="contact" id="contact">
+        <div class="contact-background"></div>
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-tag">Visit Us</span>
+                        <h2 class="section-title">Experience the <span class="gold">Golden Standard</span></h2>
+                        <p class="section-subtitle">Find us at our flagship location or order for delivery</p>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Our Location</h4>
+                                <p>123 Golden Avenue, Culinary District<br>Metropolitan City, MC 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 123-4568</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Hours</h4>
+                                <p>Mon - Thu: 11:00 AM - 10:00 PM<br>Fri - Sat: 11:00 AM - 11:00 PM<br>Sunday: 12:00 PM - 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Reserve a Table</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6+ Guests</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Any dietary requirements or special occasions..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Reserve Table</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Online Section -->
+    <section class="order-online" id="order">
+        <div class="container">
+            <div class="order-content">
+                <div class="order-text">
+                    <span class="section-tag">Order Online</span>
+                    <h2>Your Golden Meal,<br><span class="gold">Delivered</span></h2>
+                    <p>Experience Al Barakhat from the comfort of your home. Order through our partners for fast, fresh delivery straight to your door.</p>
+                    <div class="order-partners">
+                        <a href="#" class="partner" aria-label="Order via Uber Eats">
+                            <img src="https://via.placeholder.com/140x40/F5B900/050505?text=Uber+Eats" alt="Uber Eats">
+                        </a>
+                        <a href="#" class="partner" aria-label="Order via DoorDash">
+                            <img src="https://via.placeholder.com/140x40/F5B900/050505?text=DoorDash" alt="DoorDash">
+                        </a>
+                        <a href="#" class="partner" aria-label="Order via Grubhub">
+                            <img src="https://via.placeholder.com/140x40/F5B900/050505?text=Grubhub" alt="Grubhub">
+                        </a>
+                    </div>
+                </div>
+                <div class="order-visual">
+                    <div class="order-phone">
+                        <div class="phone-screen">
+                            <div class="app-mockup">
+                                <div class="app-header">Al Barakhat</div>
+                                <div class="app-item">
+                                    <div class="app-item-img"></div>
+                                    <div class="app-item-info">
+                                        <div class="app-item-name">Golden Chicken</div>
+                                        <div class="app-item-price">$14.99</div>
+                                    </div>
+                                </div>
+                                <div class="app-item">
+                                    <div class="app-item-img"></div>
+                                    <div class="app-item-info">
+                                        <div class="app-item-name">Truffle Fries</div>
+                                        <div class="app-item-price">$8.99</div>
+                                    </div>
+                                </div>
+                                <div class="app-total">Total: $23.98</div>
+                                <div class="app-btn">Place Order</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo" aria-label="Al Barakhat Home">
+                        <img src="logo.svg" alt="Al Barakhat Logo" class="logo-image">
+                    </a>
+                    <p class="footer-tagline">Crafting golden moments since 2024. Where every bite tells a story of excellence.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M16 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8z"/>
+                                <path d="M12 17v-5"/>
+                                <path d="M15 14h-6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#menu">Golden Fried</a></li>
+                        <li><a href="#menu">Premium Burgers</a></li>
+                        <li><a href="#menu">Gourmet Sides</a></li>
+                        <li><a href="#menu">Artisan Drinks</a></li>
+                        <li><a href="#menu">Desserts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Golden</h4>
+                    <p>Subscribe for exclusive offers and new menu launches</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <p class="copyright">&copy; 2024 Al Barakhat. All rights reserved. Crafted with golden precision.</p>
+                <div class="footer-badges">
+                    <span class="badge-item">Halal Certified</span>
+                    <span class="badge-item">Fresh Daily</span>
+                    <span class="badge-item">Premium Quality</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, sans-serif;
+    --font-amiri: 'Amiri', Georgia, serif;
+    --font-playfair: 'Playfair Display', Georgia, serif;
+  }
+
+  * {
+    @apply border-brand-text-secondary/20;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-brand-background-primary text-brand-text-primary antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  html[dir="rtl"] {
+    font-family: var(--font-amiri), system-ui, sans-serif;
+  }
+
+  html[dir="ltr"]:lang(en), html[dir="ltr"]:lang(fr) {
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+
+  ::selection {
+    @apply bg-brand-accent-primary/30 text-brand-text-primary;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-brand-background-primary;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-brand-accent-primary/50 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-brand-accent-primary;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-24 lg:py-32;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gold-gradient-text {
+    @apply bg-gradient-to-r from-brand-accent-primary via-brand-accent-secondary to-brand-accent-primary bg-clip-text text-transparent;
+    background-size: 200% auto;
+    animation: shimmer 3s ease-in-out infinite;
+  }
+
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center px-8 py-4 text-base font-medium text-brand-background-primary
+           bg-gradient-to-r from-brand-accent-primary to-brand-accent-secondary
+           rounded-lg overflow-hidden transition-all duration-300
+           hover:shadow-[0_0_30px_rgba(245,185,0,0.4)] hover:scale-[1.02]
+           active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-brand-accent-primary focus:ring-offset-2 focus:ring-offset-brand-background-primary;
+  }
+
+  .btn-primary::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-brand-accent-secondary to-brand-accent-primary opacity-0 transition-opacity duration-300;
+  }
+
+  .btn-primary:hover::before {
+    @apply opacity-100;
+  }
+
+  .btn-primary span {
+    @apply relative z-10;
+  }
+
+  .btn-secondary {
+    @apply relative inline-flex items-center justify-center px-8 py-4 text-base font-medium text-brand-text-primary
+           border border-brand-accent-primary/50 bg-transparent
+           rounded-lg overflow-hidden transition-all duration-300
+           hover:bg-brand-accent-primary/10 hover:border-brand-accent-primary
+           hover:shadow-[0_0_30px_rgba(245,185,0,0.2)] hover:scale-[1.02]
+           active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-brand-accent-primary focus:ring-offset-2 focus:ring-offset-brand-background-primary;
+  }
+
+  .btn-secondary span {
+    @apply relative z-10;
+  }
+
+  .card-base {
+    @apply bg-brand-background-secondary/50 backdrop-blur-sm border border-brand-text-secondary/10
+           rounded-2xl overflow-hidden transition-all duration-500
+           hover:border-brand-accent-primary/30 hover:shadow-[0_20px_40px_rgba(0,0,0,0.3)];
+  }
+
+  .input-base {
+    @apply w-full px-5 py-4 text-brand-text-primary bg-brand-background-secondary/50
+           border border-brand-text-secondary/20 rounded-lg
+           placeholder:text-brand-text-secondary/50
+           focus:outline-none focus:border-brand-accent-primary focus:ring-2 focus:ring-brand-accent-primary/20
+           transition-all duration-300;
+  }
+
+  .label-base {
+    @apply block text-sm font-medium text-brand-text-secondary mb-2;
+  }
+
+  .section-title {
+    @apply text-3xl sm:text-4xl lg:text-5xl font-display font-medium text-center mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg sm:text-xl text-brand-text-secondary text-center max-w-2xl mx-auto mb-16;
+  }
+
+  .gold-divider {
+    @apply w-24 h-px bg-gradient-to-r from-transparent via-brand-accent-primary to-transparent mx-auto mb-8;
+  }
+}
+
+@layer utilities {
+  .animate-in {
+    animation-fill-mode: both;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
