@@ -47,71 +47,39 @@ export function Hero() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(245,185,0,0.08)_0%,_transparent_70%)]" />
       </div>
 
-      {/* Floating Gold Particles */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        {[1, 2, 3, 4, 5].map((i) => (
-          <motion.div
-            key={i}
-            className="absolute w-1 h-1 bg-brand-accent-primary/30 rounded-full"
-            style={{
-              left: `${10 + i * 15}%`,
-              top: `${20 + i * 10}%`,
-            }}
-            animate={{
-              y: [-20, 20, -20],
-              x: [-10, 10, -10],
-              opacity: [0.1, 0.4, 0.1],
-            }}
-            transition={{
-              duration: 8 + i * 2,
-              repeat: Infinity,
-              ease: 'easeInOut',
-            }}
-          />
-        ))}
-      </div>
-
       {/* Content */}
       <div className="container-custom relative z-10 pt-16 lg:pt-20 pb-20">
-        <motion.div
-          className="max-w-4xl mx-auto text-center"
-          variants={containerVariants}
-          initial="hidden"
-          animate="visible"
-        >
+        <div className="max-w-4xl mx-auto text-center opacity-100">
           {/* Badge */}
-          <motion.div variants={itemVariants} className="mb-8">
+          <div className="mb-8">
             <span className="inline-flex items-center space-x-2 rtl:space-x-reverse px-5 py-2.5 bg-brand-accent-primary/10 border border-brand-accent-primary/30 rounded-full text-sm font-medium">
               <Star className="w-4 h-4 text-brand-accent-primary" aria-hidden="true" />
               <span className="text-brand-accent-primary">5.0 ★ Google · 4 avis</span>
             </span>
-          </motion.div>
+          </div>
 
           {/* Headline */}
-          <motion.h1
+          <h1
             id="hero-title"
-            variants={itemVariants}
-            className="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-medium leading-tight mb-6 text-balance"
+            className="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-medium leading-tight mb-6 text-balance text-brand-text-primary"
           >
-            <span className="block text-brand-text-primary">
+            <span className="block">
               {translations.hero.headline.split(' ').slice(0, -1).join(' ')}
             </span>
             <span className="block gold-gradient-text">
               {translations.hero.headline.split(' ').pop()}
             </span>
-          </motion.h1>
+          </h1>
 
           {/* Subheadline */}
-          <motion.p
-            variants={itemVariants}
+          <p
             className="text-lg sm:text-xl lg:text-2xl text-brand-text-secondary max-w-3xl mx-auto mb-10 leading-relaxed text-balance"
           >
             {translations.hero.subheadline}
-          </motion.p>
+          </p>
 
           {/* Info Bar */}
-          <motion.div
-            variants={itemVariants}
+          <div
             className="flex flex-wrap items-center justify-center space-x-8 rtl:space-x-reverse mb-12 text-sm text-brand-text-secondary/80"
           >
             <div className="flex items-center space-x-2 rtl:space-x-reverse">
@@ -126,11 +94,10 @@ export function Hero() {
               <Star className="w-4 h-4 text-brand-accent-primary" aria-hidden="true" />
               <span>5.0 ★ (4 avis)</span>
             </div>
-          </motion.div>
+          </div>
 
           {/* CTA Buttons */}
-          <motion.div
-            variants={itemVariants}
+          <div
             className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6"
           >
             <Link href="#menu" className="w-full sm:w-auto">
@@ -149,25 +116,8 @@ export function Hero() {
                 {translations.hero.reserve}
               </Button>
             </a>
-          </motion.div>
-
-          {/* Scroll Indicator */}
-          <motion.div
-            variants={itemVariants}
-            className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce"
-            aria-hidden="true"
-          >
-            <motion.div
-              className="w-6 h-10 border-2 border-brand-text-secondary/30 rounded-full flex justify-center pt-2"
-            >
-              <motion.div
-                className="w-1.5 h-1.5 bg-brand-accent-primary rounded-full"
-                animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 1.5, repeat: Infinity }}
-              />
-            </motion.div>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
       </div>
     </section>
   );
