@@ -61,7 +61,7 @@ export function Footer() {
                 <div className="absolute inset-0 bg-gradient-to-br from-brand-accent-primary to-brand-accent-secondary rounded-xl opacity-20 blur-xl" />
               </div>
               <span className="font-display text-xl font-medium gold-gradient-text">
-                www.albarakat1.com
+                Al Barakat
               </span>
             </Link>
 

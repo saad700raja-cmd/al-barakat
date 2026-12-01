@@ -64,7 +64,7 @@ export function Navbar() {
               <div className="absolute inset-0 bg-gradient-to-br from-brand-accent-primary to-brand-accent-secondary rounded-xl opacity-20 blur-xl animate-pulse-gold" />
             </div>
             <span className="hidden sm:block font-display text-xl lg:text-2xl font-medium gold-gradient-text">
-              www.albarakat1.com
+              Al Barakat
             </span>
           </Link>
 
